@@ -570,6 +570,9 @@ export default function ProfilePage() {
                   Active Delivery
                 </span>
               </div>
+
+              <div className="flex flex-wrap items-center justify-between gap-3 text-xs pt-1">
+                <span className="text-slate-600">Monthly Plan Cost: <strong className="text-slate-800 font-bold">₹2,400 / month</strong></span>
                 <a
                   href="https://wa.me/9716003060?text=Hello%20DairyCool%2C%20I%20want%20to%20manage%20my%20milk%20subscription"
                   target="_blank"
