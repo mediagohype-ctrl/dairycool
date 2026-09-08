@@ -231,7 +231,7 @@ export default function ProfilePage() {
                 <div className="space-y-1">
                   <h3 className="text-base font-bold text-slate-800">No Orders Placed Yet</h3>
                   <p className="text-xs text-slate-500 max-w-sm mx-auto">
-                    When you order fresh A2 Bilona Ghee or Desi Cow products, your order details will appear here.
+                    When you order fresh Bilona Ghee or Desi Cow products, your order details will appear here.
                   </p>
                 </div>
                 <Link
@@ -557,22 +557,19 @@ export default function ProfilePage() {
           <div className="space-y-4 max-w-3xl">
             <div>
               <h2 className="text-xl font-bold text-slate-800">Fresh Milk Subscriptions</h2>
-              <p className="text-xs text-slate-500">Daily morning A2 Desi Cow Milk delivery schedule</p>
+              <p className="text-xs text-slate-500">Daily morning Desi Cow Milk delivery schedule</p>
             </div>
 
             <div className="bg-white rounded-2xl p-6 border border-slate-200 shadow-sm space-y-4">
               <div className="flex flex-wrap items-center justify-between gap-3 pb-3 border-b border-slate-100">
                 <div>
-                  <h4 className="font-bold text-base text-slate-800">A2 Desi Cow Milk (1 Litre / Day)</h4>
+                  <h4 className="font-bold text-base text-slate-800">Desi Cow Milk (1 Litre / Day)</h4>
                   <p className="text-xs text-slate-500">Doorstep Delivery Time: 6:00 AM - 7:30 AM</p>
                 </div>
                 <span className="bg-emerald-50 text-emerald-700 text-xs font-semibold px-3 py-1 rounded-full border border-emerald-200">
                   Active Delivery
                 </span>
               </div>
-
-              <div className="flex flex-wrap items-center justify-between gap-3 text-xs pt-1">
-                <span className="text-slate-600">Monthly Plan Cost: <strong className="text-slate-800 font-bold">₹2,400 / month</strong></span>
                 <a
                   href="https://wa.me/9716003060?text=Hello%20DairyCool%2C%20I%20want%20to%20manage%20my%20milk%20subscription"
                   target="_blank"

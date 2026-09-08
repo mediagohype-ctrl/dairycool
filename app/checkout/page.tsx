@@ -167,7 +167,7 @@ export default function CheckoutPage() {
         amount: data.amount,
         currency: data.currency,
         name: "Dairy Cool Farm",
-        description: "Pure Bilona A2 Ghee Order",
+        description: "Pure Bilona Ghee Order",
         order_id: data.orderId,
         prefill: {
           name: form.name,

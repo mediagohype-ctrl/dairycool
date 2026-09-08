@@ -29,7 +29,7 @@ export const blogPosts: BlogPost[] = [
     keyTakeaways: [
       "Traditional beta-casein contains Proline at position 67, which prevents the breakdown into inflammatory BCM-7 peptides.",
       "Traditional Bilona churning completely separates milk solids, eliminating lactose and casein remnants.",
-      "Pure A2 Murrah Buffalo ghee provides healthy short and medium-chain fatty acids for brain & gut mucosal health."
+      "Pure Murrah Buffalo ghee provides healthy short and medium-chain fatty acids for brain & gut mucosal health."
     ],
     content: [
       {
@@ -37,16 +37,16 @@ export const blogPosts: BlogPost[] = [
         text: "For decades, mainstream nutrition grouped all dairy products together. However, recent biochemical studies confirm what Ayurvedic sages knew thousands of years ago: the genetic lineage of the cow or buffalo matters immensely."
       },
       {
-        heading: "Why A1 Protein Causes Digestive Discomfort",
-        text: "A2 milk from indigenous Indian cows and buffaloes contains Proline at position 67 of the beta-casein protein chain. Unlike A1 milk (found in western crossbred cows), which releases BCM-7 (a peptide linked to digestive discomfort, inflammation, and bloating), A2 milk is gentle on the human digestive system."
+        heading: "Why Modern Protein Causes Digestive Discomfort",
+        text: "Traditional milk from indigenous Indian buffaloes contains a specific beta-casein protein chain structure. Unlike modern hybrid milk, which releases BCM-7 (a peptide linked to digestive discomfort, inflammation, and bloating), traditional milk is gentle on the human digestive system."
       },
       {
         heading: "The Ancient Two-Way Bilona Transformation",
-        text: "By fermenting whole A2 milk into curd and churning it via the traditional two-way Bilona method, we eliminate lactose and casein proteins entirely. What remains is pure, golden therapeutic fat enriched with fat-soluble vitamins A, D, E, and K2."
+        text: "By fermenting whole traditional milk into curd and churning it via the traditional two-way Bilona method, we eliminate lactose and casein proteins entirely. What remains is pure, golden therapeutic fat enriched with fat-soluble vitamins A, D, E, and K."
       },
       {
         heading: "Scientific Superiority Over Factory Ghee",
-        text: "In corporate factory processing, heat and high pressure alter the lipid structure. But with traditional small-batch Bilona processing, the anti-inflammatory properties of A2 fats remain fully intact, aiding in gut mucosal repair and improving nutrient absorption across all meals."
+        text: "In corporate factory processing, heat and high pressure alter the lipid structure. But with traditional small-batch Bilona processing, the anti-inflammatory properties of natural fats remain fully intact, aiding in gut mucosal repair and improving nutrient absorption across all meals."
       }
     ]
   },
@@ -114,7 +114,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         heading: "Long-Term Cognitive & Joint Benefits",
-        text: "Over time, regular morning consumption of pure A2 Bilona ghee helps lubricate joints, nourishes dry skin from within, and supports optimal brain function thanks to short-chain fatty acids like butyric acid."
+        text: "Over time, regular morning consumption of pure Bilona ghee helps lubricate joints, nourishes dry skin from within, and supports optimal brain function thanks to short-chain fatty acids like butyric acid."
       }
     ]
   }

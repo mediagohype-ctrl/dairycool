@@ -250,7 +250,7 @@ export default function BlogDetailsPage({ params }: BlogDetailsPageProps) {
                 </div>
 
                 <h3 className="text-2xl sm:text-4xl font-serif font-black text-white leading-tight">
-                  Experience Shuddh A2 Buffalo Bilona Ghee
+                  Experience Shuddh Buffalo Bilona Ghee
                 </h3>
 
                 <p className="text-stone-300 text-sm leading-relaxed">

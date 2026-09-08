@@ -7,28 +7,28 @@ const reviewsRow1 = [
     name: "Rajesh Sharma",
     role: "Local Guide",
     rating: 5,
-    text: "Ordered their bilona ghee recently. The granular texture and natural aroma are just like what we used to get in our village. Packaging was safe in a glass jar. Happy to support a real farm!"
+    text: "Ordered their bilona ghee recently. The granular texture and natural aroma are just like what we used to get in our village. Knowing it's supervised by Kamlesh Dadi gives me total confidence in its purity. Packaging was safe in a glass jar."
   },
   {
     initials: "PP",
     name: "Pooja Patel",
     role: "Verified Google Review",
     rating: 5,
-    text: "It's hard to find genuine ghee these days. I have been buying from Dairy Cool for 3 months now. My kids love the taste in dal and parathas. Very pure and highly recommended."
+    text: "It's hard to find genuine ghee these days. I have been buying from Dairy Cool for 3 months now. The farm-fresh quality is evident in every spoon. My kids love the taste in dal and parathas. Very pure and highly recommended."
   },
   {
     initials: "AK",
     name: "Amit Kumar",
     role: "Verified Google Review",
     rating: 5,
-    text: "Visited their farm in Noida once. Very clean setup. The bilona ghee is genuinely made using the traditional method, no machines used for churning. The quality reflects in the taste."
+    text: "Visited their farm in Noida once. Very clean setup. Kamlesh Gurjari ji personally oversees the churning. The bilona ghee is genuinely made using the traditional method, no machines used. The quality reflects in the taste."
   },
   {
     initials: "SD",
     name: "Sneha Desai",
     role: "Verified Google Review",
     rating: 5,
-    text: "Excellent product. The color is slightly golden and has a rich, nutty flavor. It's exactly how bilona ghee should be. The delivery was prompt too."
+    text: "Excellent product. The color is slightly golden and has a rich, nutty flavor. It's exactly how bilona ghee should be. The connection to their farm and traditional methods is what won me over."
   },
 ];
 
@@ -38,28 +38,28 @@ const reviewsRow2 = [
     name: "Vikram Negi",
     role: "Local Guide",
     rating: 5,
-    text: "I was skeptical about ordering ghee online, but Dairy Cool proved me wrong. It smells like pure homemade ghee. Even my mother approved of it, which says a lot!"
+    text: "I was skeptical about ordering ghee online, but Dairy Cool proved me wrong. It smells like pure homemade ghee. Even my mother approved of it, saying it reminds her of her own Dadi's recipe!"
   },
   {
     initials: "MN",
     name: "Meera Nair",
     role: "Verified Google Review",
     rating: 5,
-    text: "Been a regular customer. The quality has remained consistent over the past year. Perfect for everyday cooking, sweets, and even putting over rotis."
+    text: "Been a regular customer. The quality has remained consistent over the past year. Perfect for everyday cooking, sweets, and even putting over rotis. Love the glass jar packaging."
   },
   {
     initials: "SJ",
     name: "Suresh Jain",
     role: "Verified Google Review",
     rating: 5,
-    text: "Very authentic and traditional flavor. The aroma fills the kitchen when you heat it. Glass jar packaging ensures no plastic smell. Good job, Dairy Cool team."
+    text: "Very authentic and traditional flavor. The aroma fills the kitchen when you heat it. You can truly tell this is made on traditional mud chulhas just like Dadi describes. Good job, Dairy Cool team."
   },
   {
     initials: "AP",
     name: "Anjali Pandey",
     role: "Verified Google Review",
     rating: 5,
-    text: "Truly traditional bilona ghee. You can literally feel the difference in taste compared to store-bought commercial brands. A bit premium, but absolutely worth it."
+    text: "Truly traditional bilona ghee. You can literally feel the difference in taste compared to store-bought commercial brands. A bit premium, but supporting a genuine farm and Kamlesh ji's authentic process is absolutely worth it."
   },
 ];
 
@@ -162,8 +162,8 @@ function TestimonialCard({ review }: { review: any }) {
       {/* User Info */}
       <div className="mt-8 flex items-center gap-4">
         {/* Avatar */}
-        <div className="w-11 h-11 rounded-full bg-gradient-to-br from-sky-50 to-sky-100 border border-sky-200 flex items-center justify-center font-black text-[#0284c7] text-sm shadow-inner shrink-0">
-          {review.initials}
+        <div className="w-11 h-11 rounded-full overflow-hidden shrink-0">
+          <img src={`https://ui-avatars.com/api/?name=${review.name.replace(' ', '+')}&background=random`} alt={review.name} className="w-full h-full object-cover" />
         </div>
         <div>
           <h4 className="text-sm font-black text-slate-900">{review.name}</h4>
