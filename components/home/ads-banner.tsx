@@ -21,7 +21,7 @@ const OPTIMIZABLE_HOSTS = ["dairycoolfarm.com"];
 const FALLBACK_BANNER: PromoBanner = {
   id: 0,
   title: "Dairy Cool Farm Special Promotional Offer",
-  image: { url: "/images/Dairy Cool banner.png", width: 1920, height: 600 },
+  image: { url: "/images/Dairy Cool banner.png", width: 1933, height: 814 },
   mobileImage: null,
   linkUrl: "#shop",
   openInNewTab: false,
@@ -131,7 +131,7 @@ export default function AdsBanner() {
         <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden shadow-xl hover:shadow-2xl hover:shadow-sky-500/10 border border-sky-100/80 transition-all duration-500 bg-slate-900">
           {banners === null ? (
             // Loading placeholder keeps the layout stable
-            <div className="w-full aspect-[16/5] bg-slate-100 animate-pulse" />
+            <div className="w-full aspect-[12/5] bg-slate-100 animate-pulse" />
           ) : banners.length === 1 ? (
             <BannerSlide banner={banners[0]} priority />
           ) : (

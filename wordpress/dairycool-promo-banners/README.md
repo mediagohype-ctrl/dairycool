@@ -10,11 +10,11 @@ Lets the team manage the promotional banner section on the homepage (just below 
 ## Add / edit a banner
 1. **Promo Banners → Add New Banner**
 2. **Title**: a short description (used as image alt text, not shown on the banner).
-3. **Featured Image** (right side): the desktop banner. Recommended size is **1920 × 600 px**.
+3. **Featured Image** (right side): the desktop banner. Recommended size is **1920 × 800 px**.
 4. **Banner Settings**:
    - **Link**: where the banner goes when clicked (`/shop`, `#shop`, or a full `https://…` URL). Leave it empty if the banner shouldn't be clickable.
    - **Open in new tab**: optional.
-   - **Mobile Image**: optional taller or square version for phones (e.g. 800 × 800 px).
+   - **Mobile Image**: optional taller or square version for phones (recommended **1080 × 1080 px**).
 5. **Page Attributes → Order**: lower numbers show first.
 6. **Publish**.
 

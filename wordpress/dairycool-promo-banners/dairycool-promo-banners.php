@@ -94,7 +94,7 @@ function dc_promo_banner_render_meta_box($post)
     </p>
     <hr>
     <p><strong>Mobile Image (optional)</strong><br>
-        <span class="description">A taller/square version for phones. If empty, the desktop banner image (Featured Image) is used on all screens.</span>
+        <span class="description">A square version for phones (recommended 1080&times;1080). If empty, the desktop banner image (Featured Image) is used on all screens.</span>
     </p>
     <div id="dc_promo_mobile_preview" style="margin-bottom:8px;">
         <?php if ($mobile_url) : ?>
@@ -107,7 +107,7 @@ function dc_promo_banner_render_meta_box($post)
 
     <hr>
     <p class="description">
-        <strong>Tips:</strong> Set the <em>desktop banner</em> using <strong>Featured Image</strong> on the right (recommended size 1920&times;600).
+        <strong>Tips:</strong> Set the <em>desktop banner</em> using <strong>Featured Image</strong> on the right (recommended size 1920&times;800).
         Change the display order with <strong>Page Attributes &rarr; Order</strong> (lower shows first).
         Switch a banner to <strong>Draft</strong> to hide it without deleting.
     </p>
