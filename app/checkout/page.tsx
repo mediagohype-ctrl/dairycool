@@ -112,7 +112,7 @@ export default function CheckoutPage() {
 
   // Build WhatsApp message from cart
   const buildWhatsAppMessage = () => {
-    let message = "🛒 *New Order from Dairy Cool Website!*\n\n";
+    let message = "🛒 *New Order from Dairy Cool Farm Website!*\n\n";
     message += `👤 *Name:* ${form.name}\n`;
     message += `📞 *Phone:* ${form.phone}\n`;
     if (form.email) message += `📧 *Email:* ${form.email}\n`;

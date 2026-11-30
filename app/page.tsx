@@ -70,12 +70,12 @@ export default function Home() {
         setIsMobileMenuOpen={setIsMobileMenuOpen}
         cartItemsCount={totalCartCount}
         setIsCartOpen={setIsCartOpen}
-        onWhatsAppOrder={() => handleWhatsAppDirect("Hello Dairy Cool! I want to place a quick order.")}
+        onWhatsAppOrder={() => handleWhatsAppDirect("Hello Dairy Cool Farm! I want to place a quick order.")}
       />
 
       <Hero
         onPlayVideo={playVideo}
-        onWhatsAppOrder={() => handleWhatsAppDirect("Hello Dairy Cool! I want to place a quick order.")}
+        onWhatsAppOrder={() => handleWhatsAppDirect("Hello Dairy Cool Farm! I want to place a quick order.")}
       />
       
       <BilonaProcessSteps />

@@ -24,7 +24,7 @@ export default function ReturnPolicyPage() {
             </span>
             <h1 className="text-4xl md:text-5xl font-serif font-black text-slate-900">Return &amp; Refund Policy</h1>
             <p className="text-slate-600 max-w-xl mx-auto text-base">
-              At Dairy Cool, we stand by the absolute purity of our Vedic Bilona Ghee. Your satisfaction and trust are our highest priorities.
+              At Dairy Cool Farm, we stand by the absolute purity of our Vedic Bilona Ghee. Your satisfaction and trust are our highest priorities.
             </p>
           </div>
 

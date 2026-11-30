@@ -180,7 +180,7 @@ export default function ProductGrid({ onAddToCart, onBuyNow, wpProducts }: Produ
         {/* Header Section */}
         <div className="text-center space-y-4 mb-16 max-w-2xl mx-auto">
           <span className="font-cursive text-2xl text-[#0078BE] font-bold block">
-            Dairy Cool Favorites
+            Dairy Cool Farm Favorites
           </span>
           <h2 className="text-3xl sm:text-4xl md:text-5xl font-serif font-black text-slate-900 leading-tight">
             Shop Our <span className="text-[#0284c7]">Bestsellers</span>

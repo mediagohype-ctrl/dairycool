@@ -19,7 +19,7 @@ export default function AvailableOn() {
             <div className="relative w-64 h-64 sm:w-72 sm:h-72 drop-shadow-2xl z-10 transform group-hover:-translate-y-2 transition-transform duration-500">
               <Image
                 src="/images/buffalo_ghee_single.png"
-                alt="Dairy Cool Buffalo Bilona Ghee on Amazon"
+                alt="Dairy Cool Farm Buffalo Bilona Ghee on Amazon"
                 fill
                 className="object-cover rounded-xl"
                 priority
@@ -55,7 +55,7 @@ export default function AvailableOn() {
             </h2>
 
             <p className="text-slate-600 text-sm sm:text-base leading-relaxed mb-8 max-w-lg">
-              Enjoy the convenience of Amazon's reliable delivery network. Get authentic Dairy Cool Buffalo Bilona Ghee shipped anywhere in India with secure, damage-free packaging.
+              Enjoy the convenience of Amazon's reliable delivery network. Get authentic Dairy Cool Farm Buffalo Bilona Ghee shipped anywhere in India with secure, damage-free packaging.
             </p>
 
             {/* Value Propositions */}

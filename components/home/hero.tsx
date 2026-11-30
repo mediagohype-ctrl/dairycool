@@ -15,7 +15,7 @@ export default function Hero({ onPlayVideo, onWhatsAppOrder }: HeroProps) {
       <div className="absolute inset-0 w-full h-full z-0 overflow-hidden bg-[#18130F]">
         <Image
           src="/images/Dairy cool bannner.png"
-          alt="Dairy Cool Authentic Bilona Ghee"
+          alt="Dairy Cool Farm Authentic Bilona Ghee"
           fill
           sizes="100vw"
           priority
@@ -23,7 +23,7 @@ export default function Hero({ onPlayVideo, onWhatsAppOrder }: HeroProps) {
         />
         <Image
           src="/images/Dairy cool bannner mobile view.png"
-          alt="Dairy Cool Authentic Bilona Ghee Mobile"
+          alt="Dairy Cool Farm Authentic Bilona Ghee Mobile"
           fill
           sizes="100vw"
           priority

@@ -102,7 +102,7 @@ export function CartProvider({ children }: { children: React.ReactNode }) {
   };
 
   const handleWhatsAppOrder = (customMsg?: string) => {
-    const message = customMsg || "Hello Dairy Cool! I want to place an order from my cart.";
+    const message = customMsg || "Hello Dairy Cool Farm! I want to place an order from my cart.";
     window.open(`https://wa.me/9716003060?text=${encodeURIComponent(message)}`, "_blank");
   };
 

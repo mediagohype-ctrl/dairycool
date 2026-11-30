@@ -35,7 +35,7 @@ export default function ContactPage() {
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     setSubmitted(true);
-    const message = `*Dairy Cool - Contact Inquiry*\n\n*Name:* ${name}\n*Email:* ${email}\n*Phone:* ${phone}\n*Schedule:* ${scheduleCall}\n*Issue:* ${comment}`;
+    const message = `*Dairy Cool Farm - Contact Inquiry*\n\n*Name:* ${name}\n*Email:* ${email}\n*Phone:* ${phone}\n*Schedule:* ${scheduleCall}\n*Issue:* ${comment}`;
     handleWhatsAppDirect(message);
     setName("");
     setEmail("");
@@ -109,7 +109,7 @@ export default function ContactPage() {
                     </div>
                     <h3 className="text-2xl font-serif font-black text-green-900">Inquiry Received!</h3>
                     <p className="text-sm text-green-800 leading-relaxed max-w-md mx-auto">
-                      Thank you for reaching out to Dairy Cool! Your message has been formatted and opened in WhatsApp for instant submission, and recorded in our farm support queue.
+                      Thank you for reaching out to Dairy Cool Farm! Your message has been formatted and opened in WhatsApp for instant submission, and recorded in our farm support queue.
                     </p>
                     <button
                       onClick={() => setSubmitted(false)}
@@ -225,7 +225,7 @@ export default function ContactPage() {
                     </div>
                     <div className="pt-2 border-t border-stone-100">
                       <button 
-                        onClick={() => handleWhatsAppDirect("Hello! I have a query regarding Dairy Cool.")}
+                        onClick={() => handleWhatsAppDirect("Hello! I have a query regarding Dairy Cool Farm.")}
                         className="text-[#0078BE] hover:text-[#0067a5] font-extrabold text-sm hover:underline text-left block"
                       >
                         +91 9716003060

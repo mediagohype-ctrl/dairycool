@@ -41,7 +41,7 @@ export default function BlogDetailsPage({ params }: BlogDetailsPageProps) {
         <Header isMobileMenuOpen={isMobileMenuOpen} setIsMobileMenuOpen={setIsMobileMenuOpen} />
         <div className="py-24 text-center px-4 max-w-lg mx-auto">
           <h1 className="text-3xl font-bold font-serif text-slate-900 mb-4">Article Not Found</h1>
-          <p className="text-slate-600 mb-8">The requested article could not be located in the Dairy Cool Journal.</p>
+          <p className="text-slate-600 mb-8">The requested article could not be located in the Dairy Cool Farm Journal.</p>
           <Link
             href="/blog"
             className="inline-flex items-center gap-2 bg-[#0078BE] text-white px-6 py-3 rounded-full font-bold text-sm"
@@ -67,7 +67,7 @@ export default function BlogDetailsPage({ params }: BlogDetailsPageProps) {
 
   const handleWhatsApp = () => {
     if (typeof window !== "undefined") {
-      const text = encodeURIComponent(`Check out this article on Dairy Cool: ${post.title}\n${window.location.href}`);
+      const text = encodeURIComponent(`Check out this article on Dairy Cool Farm: ${post.title}\n${window.location.href}`);
       window.open(`https://wa.me/?text=${text}`, "_blank");
     }
   };
@@ -177,7 +177,7 @@ export default function BlogDetailsPage({ params }: BlogDetailsPageProps) {
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent" />
               <div className="absolute bottom-4 left-6 right-6 text-white text-xs font-medium text-stone-200">
-                Dairy Cool Authentic Handcrafted Bilona Ghee Process
+                Dairy Cool Farm Authentic Handcrafted Bilona Ghee Process
               </div>
             </div>
           )}
@@ -233,7 +233,7 @@ export default function BlogDetailsPage({ params }: BlogDetailsPageProps) {
               <div className="relative h-56 md:h-64 w-full flex items-center justify-center">
                 <Image
                   src="/images/buffalo_ghee_single.png"
-                  alt="Dairy Cool Buffalo Bilona Ghee"
+                  alt="Dairy Cool Farm Buffalo Bilona Ghee"
                   fill
                   className="object-contain drop-shadow-2xl"
                 />

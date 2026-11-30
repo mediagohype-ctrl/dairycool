@@ -123,8 +123,16 @@ export default function Footer() {
                 className="object-contain object-left brightness-0 invert opacity-100 drop-shadow-md"
               />
             </div>
+            <div>
+              <h3 className="font-serif font-black text-2xl text-white tracking-wide">
+                Dairy Cool <span className="text-amber-400">Farm</span>
+              </h3>
+              <p className="text-[11px] font-bold uppercase tracking-[0.25em] text-slate-500 mt-1">
+                Pure Vedic Bilona Ghee
+              </p>
+            </div>
             <p className="text-slate-400 text-sm leading-relaxed max-w-sm">
-              Preserving traditional Indian dairy recipes and heritage, overseen by grandmother Kamlesh Gurjari at our Greater Noida farms.
+              At Dairy Cool Farm, we preserve traditional Indian dairy recipes and heritage, overseen by grandmother Kamlesh Gurjari at our Greater Noida farms.
             </p>
             <div className="flex items-center gap-4 pt-4">
               <a href="#" className="w-10 h-10 rounded-full bg-[#0A1A2F] border border-slate-700 flex items-center justify-center text-slate-400 hover:text-amber-400 hover:border-amber-400 transition-all hover:-translate-y-1 shadow-sm">
@@ -192,6 +200,7 @@ export default function Footer() {
                   <MapPin className="w-3.5 h-3.5 text-slate-300 group-hover:text-slate-900 transition-colors" />
                 </div>
                 <span className="leading-relaxed font-medium">
+                  <span className="block text-white font-semibold">Dairy Cool Farm</span>
                   Village Jansiwana, Near Maripat Railway Station, Greater Noida West, UP - 203207
                 </span>
               </li>

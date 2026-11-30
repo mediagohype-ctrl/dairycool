@@ -39,13 +39,13 @@ export default function GalleryGrid() {
       id: `img-${idx}`,
       type: "image" as const,
       src: `/Gallery/Images/${file}`,
-      title: `Dairy Cool Photo ${idx + 1}`,
+      title: `Dairy Cool Farm Photo ${idx + 1}`,
     })),
     ...videoFiles.map((file, idx) => ({
       id: `vid-${idx}`,
       type: "video" as const,
       src: `/Gallery/Video/${file}`,
-      title: `Dairy Cool Video Clip ${idx + 1}`,
+      title: `Dairy Cool Farm Video Clip ${idx + 1}`,
     })),
   ];
 

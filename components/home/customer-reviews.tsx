@@ -114,7 +114,7 @@ export default function CustomerReviews() {
                   ★ ★ ★ ★ ★ <span className="text-slate-400 ml-1">3 weeks ago</span>
                 </div>
                 <p className="text-xs text-slate-700 leading-relaxed">
-                  Authentic flavor. I have tried many brands claiming bilona, but Dairy Cool's quality is top notch. Dadi's recipe truly stands out. Safe delivery and great customer support on WhatsApp.
+                  Authentic flavor. I have tried many brands claiming bilona, but Dairy Cool Farm's quality is top notch. Dadi's recipe truly stands out. Safe delivery and great customer support on WhatsApp.
                 </p>
                 <div className="flex gap-2 pt-2">
                   <div className="w-16 h-16 bg-slate-100 rounded-lg overflow-hidden relative">

@@ -72,7 +72,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         heading: "The Sacred Clay Chulha Method",
-        text: "At Dairy Cool, our village artisans boil fresh butter in traditional earthen pots (Khadhais) over slow-burning mud chulhas fueled by sun-dried cow dung cakes and mango wood. This slow, steady thermal transfer allows milk sugars to caramelize gently over 4 to 6 hours without scorching the delicate nutrients."
+        text: "At Dairy Cool Farm, our village artisans boil fresh butter in traditional earthen pots (Khadhais) over slow-burning mud chulhas fueled by sun-dried cow dung cakes and mango wood. This slow, steady thermal transfer allows milk sugars to caramelize gently over 4 to 6 hours without scorching the delicate nutrients."
       },
       {
         heading: "Earthen Absorption & Granular Perfection",
@@ -102,7 +102,7 @@ export const blogPosts: BlogPost[] = [
     content: [
       {
         heading: "The Ancient Practice of Snehana",
-        text: "Before reaching for morning caffeine, try this ancient yogic practice: stir one teaspoon of warm Dairy Cool Bilona Ghee into a glass of lukewarm water and consume it on an empty stomach."
+        text: "Before reaching for morning caffeine, try this ancient yogic practice: stir one teaspoon of warm Dairy Cool Farm Bilona Ghee into a glass of lukewarm water and consume it on an empty stomach."
       },
       {
         heading: "Flushing Out Toxins (Ama)",

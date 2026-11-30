@@ -52,7 +52,7 @@ export default function WhyChooseUs() {
         {/* Header */}
         <div className="text-center space-y-3 mb-20 max-w-2xl mx-auto">
           <span className="font-cursive text-2xl text-[#0078BE] font-bold block">
-            Why DAIRY COOL Ghee
+            Why DAIRY COOL FARM Ghee
           </span>
           <h2 className="text-4xl md:text-5xl font-serif font-black text-[#2E271E] leading-tight">
             Kyun Hai <span className="text-[#0284c7]">Hum Alag?</span>
@@ -97,7 +97,7 @@ export default function WhyChooseUs() {
             <div className="relative w-[260px] h-[260px] sm:w-[300px] sm:h-[300px] lg:w-[380px] lg:h-[380px] rounded-[2.5rem] sm:rounded-[3rem] overflow-hidden border-6 sm:border-8 border-white shadow-[0_20px_50px_rgba(0,0,0,0.15)] transform group-hover:scale-105 transition-transform duration-700">
               <Image 
                 src="/images/buffalo_ghee_single.png"
-                alt="DAIRY COOL Pure Bilona Ghee"
+                alt="DAIRY COOL FARM Pure Bilona Ghee"
                 fill
                 className="object-cover hover:scale-110 transition-transform duration-1000 ease-out"
                 priority

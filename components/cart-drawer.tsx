@@ -35,7 +35,7 @@ export default function CartDrawer({
   const handleWhatsAppCheckout = () => {
     if (items.length === 0) return;
     
-    let message = "Hello Dairy Cool! I want to order:\n\n";
+    let message = "Hello Dairy Cool Farm! I want to order:\n\n";
     items.forEach((item) => {
       message += `🥛 *${item.name}* (${item.size}) - Qty: ${item.quantity} - Price: ₹${item.price * item.quantity}\n`;
     });

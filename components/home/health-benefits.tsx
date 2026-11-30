@@ -78,7 +78,7 @@ const qualities = [
       "Strictly free from any artificial colors, flavors, or preservatives.",
       "Carefully packaged in glass jars to maintain its pristine quality."
     ],
-    article: "At DAIRY COOL, we take pride in our farm-to-table approach. Our ghee is made without any compromises—no synthetic fortification, no preservatives, and no adulteration. Just pure, natural goodness straight from our happy buffaloes.",
+    article: "At DAIRY COOL FARM, we take pride in our farm-to-table approach. Our ghee is made without any compromises—no synthetic fortification, no preservatives, and no adulteration. Just pure, natural goodness straight from our happy buffaloes.",
     readTime: "2 min read"
   }
 ];
@@ -136,7 +136,7 @@ export default function HealthBenefits() {
               <div className="relative w-full aspect-square max-w-[260px] rounded-xl bg-[#FAF8F5] border border-slate-100 p-4 flex items-center justify-center">
                 <Image
                   src="/images/buffalo_ghee_single.png"
-                  alt={`DAIRY COOL Ghee - ${activeQuality.name}`}
+                  alt={`DAIRY COOL FARM Ghee - ${activeQuality.name}`}
                   fill
                   className="object-contain p-2"
                   priority

@@ -71,10 +71,10 @@ export default function RegisterPage() {
               </Link>
 
               <h1 className="text-3xl font-serif font-black text-[#0078BE]">
-                Create Dairy Cool Account
+                Create Dairy Cool Farm Account
               </h1>
               <p className="text-xs text-slate-500">
-                Join Dairy Cool to manage deliveries, track orders, & enjoy pure farm products
+                Join Dairy Cool Farm to manage deliveries, track orders, & enjoy pure farm products
               </p>
             </div>
 

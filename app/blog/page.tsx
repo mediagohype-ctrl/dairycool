@@ -61,7 +61,7 @@ export default function BlogPage() {
             </div>
 
             <h1 className="text-4xl sm:text-6xl lg:text-7xl font-serif font-black text-white leading-tight drop-shadow-md">
-              Dairy Cool <span className="text-[#2B92E4]">Journal</span>
+              Dairy Cool Farm <span className="text-[#2B92E4]">Journal</span>
             </h1>
 
             <p className="text-stone-300 text-base sm:text-xl max-w-2xl mx-auto font-medium leading-relaxed">

@@ -121,8 +121,8 @@ const productsData: Record<string, ProductDetails> = {
 
 const faqs = [
   {
-    q: "How is Dairy Cool Bilona Ghee different from market ghee?",
-    a: "Market ghee is mostly made directly by heating raw milk cream (malai) or leftover butter in mass industrial factories. Dairy Cool ghee is crafted using the ancient 5-step Vedic Bilona method: boiled raw milk → curd overnight → wooden bilona churning → makhan extraction → slow cooking in clay/brass vessels. This preserves native enzymes, granular texture, and authentic aroma."
+    q: "How is Dairy Cool Farm Bilona Ghee different from market ghee?",
+    a: "Market ghee is mostly made directly by heating raw milk cream (malai) or leftover butter in mass industrial factories. Dairy Cool Farm ghee is crafted using the ancient 5-step Vedic Bilona method: boiled raw milk → curd overnight → wooden bilona churning → makhan extraction → slow cooking in clay/brass vessels. This preserves native enzymes, granular texture, and authentic aroma."
   },
   {
     q: "Why is Bilona Ghee packaged only in Glass Jars?",
@@ -561,7 +561,7 @@ export default function ProductPage({ params }: { params: Promise<{ id: string }
                 {activeAccordion === "description" && (
                   <div className="px-6 pb-6 pt-1 text-xs sm:text-sm text-slate-600 leading-relaxed space-y-3 bg-slate-50/50">
                     <p className="font-semibold text-slate-900">{product.desc}</p>
-                    <p>Unlike commercial market ghee made by heating residual milk cream, Dairy Cool bilona ghee is crafted by boiling farm-fresh buffalo milk, converting it into curd overnight, and churning it with wooden bilonas in clay pots.</p>
+                    <p>Unlike commercial market ghee made by heating residual milk cream, Dairy Cool Farm bilona ghee is crafted by boiling farm-fresh buffalo milk, converting it into curd overnight, and churning it with wooden bilonas in clay pots.</p>
                     <p>It is a traditional dietary fat, rich in authentic taste and aroma, and suitable for everyday cooking.</p>
                   </div>
                 )}
@@ -629,7 +629,7 @@ export default function ProductPage({ params }: { params: Promise<{ id: string }
             <span className="text-xs font-bold text-[#0078BE] uppercase tracking-widest block">Ancient Vedic Tradition</span>
             <h2 className="text-2xl sm:text-4xl font-serif font-black text-slate-900">The 5-Step Bilona Process</h2>
             <p className="text-xs sm:text-sm text-slate-500 max-w-2xl mx-auto leading-relaxed">
-              It takes 30 Litres of pure fresh buffalo milk to craft just 1 Litre of Dairy Cool Bilona Ghee. Discover our age-old process:
+              It takes 30 Litres of pure fresh buffalo milk to craft just 1 Litre of Dairy Cool Farm Bilona Ghee. Discover our age-old process:
             </p>
           </div>
 
@@ -682,7 +682,7 @@ export default function ProductPage({ params }: { params: Promise<{ id: string }
         <section className="bg-white rounded-3xl border border-slate-200/80 p-6 sm:p-10 shadow-sm mb-12 w-full">
           <div className="text-center w-full mb-8 space-y-2">
             <span className="text-xs font-bold text-[#0078BE] uppercase tracking-widest block">The Truth About Purity</span>
-            <h2 className="text-2xl sm:text-4xl font-serif font-black text-slate-900">Why Dairy Cool Bilona Ghee is Superior</h2>
+            <h2 className="text-2xl sm:text-4xl font-serif font-black text-slate-900">Why Dairy Cool Farm Bilona Ghee is Superior</h2>
             <p className="text-xs sm:text-sm text-slate-500 max-w-xl mx-auto leading-relaxed">
               Most store-bought ghee is made commercially from leftover dairy cream. Here is how our traditional Vedic method compares:
             </p>
@@ -694,7 +694,7 @@ export default function ProductPage({ params }: { params: Promise<{ id: string }
                 <tr className="border-b-2 border-slate-200 bg-slate-50">
                   <th className="py-4 px-6 font-serif font-bold text-slate-700 text-sm w-1/3">Quality Feature</th>
                   <th className="py-4 px-6 font-serif font-black text-[#0078BE] text-base w-1/3 bg-sky-50/50">
-                    Dairy Cool Vedic Bilona Ghee
+                    Dairy Cool Farm Vedic Bilona Ghee
                   </th>
                   <th className="py-4 px-6 font-serif font-medium text-slate-500 text-sm w-1/3">
                     Commercial Store-Bought Ghee
@@ -787,7 +787,7 @@ export default function ProductPage({ params }: { params: Promise<{ id: string }
                 </div>
                 <h4 className="font-serif font-bold text-slate-900 text-base">&quot;Exact taste of my grandmother&apos;s ghee!&quot;</h4>
                 <p className="text-xs text-slate-600 leading-relaxed">
-                  I was skeptical about buying Bilona ghee online, but Dairy Cool blew my expectations away. The granular texture and nutty aroma took me straight back to my village home.
+                  I was skeptical about buying Bilona ghee online, but Dairy Cool Farm blew my expectations away. The granular texture and nutty aroma took me straight back to my village home.
                 </p>
               </div>
               <div className="pt-3 border-t border-slate-200 flex items-center justify-between text-xs">

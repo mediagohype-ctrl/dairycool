@@ -28,7 +28,7 @@ const videoCategories = [
     title: "Video 4: Slow-Cooking Makhan into Granular Ghee",
     videoId: "/videos/video4.MOV",
     image: "/images/buffalo_ghee_single.png",
-    desc: "Low-flame copper pot heating that gives Dairy Cool Ghee its rich granular texture."
+    desc: "Low-flame copper pot heating that gives Dairy Cool Farm Ghee its rich granular texture."
   },
   {
     title: "Video 5: Dadi's Purity Check & Glass Jar Packaging",

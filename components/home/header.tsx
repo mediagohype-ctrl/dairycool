@@ -56,7 +56,7 @@ export default function Header({
           <div className="relative h-18 w-36">
             <Image
               src="/images/logo.png"
-              alt="Dairy Cool Logo"
+              alt="Dairy Cool Farm Logo"
               fill
               sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
               style={{ 

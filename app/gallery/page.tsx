@@ -18,7 +18,7 @@ export default function GalleryPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center max-w-3xl mx-auto mb-10">
             <span className="font-cursive text-2xl text-amber-600 font-bold block mb-1">
-              Dairy Cool Moments
+              Dairy Cool Farm Moments
             </span>
             <h1 className="text-4xl sm:text-5xl font-serif font-black text-[#2E271E] mb-4">
               Our Media Gallery

@@ -29,7 +29,7 @@ const timeline = [
   {
     year: "Today",
     title: "Still Dadi's Recipe",
-    desc: "Every jar of Dairy Cool ghee is made under Dadi's supervision. No shortcuts. No compromises. Just 30 litres of milk crafted into 1 litre of golden ghee.",
+    desc: "Every jar of Dairy Cool Farm ghee is made under Dadi's supervision. No shortcuts. No compromises. Just 30 litres of milk crafted into 1 litre of golden ghee.",
   },
 ];
 
@@ -167,7 +167,7 @@ export default function AboutDadi() {
         {/* Right: Story text */}
         <div className="space-y-6">
           <div>
-            <p className="text-xs font-extrabold tracking-[0.3em] uppercase text-[#0078BE] mb-2">The Dairy Cool Story</p>
+            <p className="text-xs font-extrabold tracking-[0.3em] uppercase text-[#0078BE] mb-2">The Dairy Cool Farm Story</p>
             <h3 className="text-3xl md:text-4xl font-serif font-black text-slate-900 leading-tight mb-4">
               From a Village Kitchen to<br />
               <span className="text-[#0078BE]">Your Family Table</span>

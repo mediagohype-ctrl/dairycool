@@ -423,7 +423,7 @@ export default function AdminDashboardPage() {
                 Official Farm Portal
               </span>
               <h1 className="text-xl sm:text-2xl font-serif font-bold text-white tracking-tight">
-                Dairy Cool Admin Control Center
+                Dairy Cool Farm Admin Control Center
               </h1>
             </div>
             <p className="text-xs text-slate-400">
@@ -1036,7 +1036,7 @@ export default function AdminDashboardPage() {
               </div>
 
               <div className="text-center text-[10px] text-slate-400 pt-4 border-t border-slate-200">
-                Thank you for ordering farm-fresh Bilona Ghee from Dairy Cool! Hand-churned with love under Dadi&apos;s guidance.
+                Thank you for ordering farm-fresh Bilona Ghee from Dairy Cool Farm! Hand-churned with love under Dadi&apos;s guidance.
               </div>
             </div>
 

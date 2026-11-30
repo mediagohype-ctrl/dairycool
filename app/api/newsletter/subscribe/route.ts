@@ -40,7 +40,7 @@ export async function POST(req: Request) {
 
     return NextResponse.json({
       success: true,
-      message: "Thank you for subscribing! Welcome to the Dairy Cool family.",
+      message: "Thank you for subscribing! Welcome to the Dairy Cool Farm family.",
     });
   } catch (error: any) {
     return NextResponse.json(

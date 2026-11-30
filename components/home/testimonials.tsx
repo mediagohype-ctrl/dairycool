@@ -14,7 +14,7 @@ const reviewsRow1 = [
     name: "Pooja Patel",
     role: "Verified Google Review",
     rating: 5,
-    text: "It's hard to find genuine ghee these days. I have been buying from Dairy Cool for 3 months now. The farm-fresh quality is evident in every spoon. My kids love the taste in dal and parathas. Very pure and highly recommended."
+    text: "It's hard to find genuine ghee these days. I have been buying from Dairy Cool Farm for 3 months now. The farm-fresh quality is evident in every spoon. My kids love the taste in dal and parathas. Very pure and highly recommended."
   },
   {
     initials: "AK",
@@ -38,7 +38,7 @@ const reviewsRow2 = [
     name: "Vikram Negi",
     role: "Local Guide",
     rating: 5,
-    text: "I was skeptical about ordering ghee online, but Dairy Cool proved me wrong. It smells like pure homemade ghee. Even my mother approved of it, saying it reminds her of her own Dadi's recipe!"
+    text: "I was skeptical about ordering ghee online, but Dairy Cool Farm proved me wrong. It smells like pure homemade ghee. Even my mother approved of it, saying it reminds her of her own Dadi's recipe!"
   },
   {
     initials: "MN",
@@ -52,7 +52,7 @@ const reviewsRow2 = [
     name: "Suresh Jain",
     role: "Verified Google Review",
     rating: 5,
-    text: "Very authentic and traditional flavor. The aroma fills the kitchen when you heat it. You can truly tell this is made on traditional mud chulhas just like Dadi describes. Good job, Dairy Cool team."
+    text: "Very authentic and traditional flavor. The aroma fills the kitchen when you heat it. You can truly tell this is made on traditional mud chulhas just like Dadi describes. Good job, Dairy Cool Farm team."
   },
   {
     initials: "AP",

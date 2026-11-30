@@ -9,7 +9,7 @@ const faqData = [
     category: "Vedic Process",
   },
   {
-    question: "Why is Dairy Cool Ghee called 'Danedar' (Grainy texture)?",
+    question: "Why is Dairy Cool Farm Ghee called 'Danedar' (Grainy texture)?",
     answer:
       "The signature grainy texture (Danedar granular crystallization) is the ultimate hallmark of pure, unadulterated Bilona ghee. It occurs naturally during our slow wood-fire heating and natural cooling process at room temperature. Different fatty acids solidify at different temperatures, creating those delightful golden granules that melt instantly on warm rotis.",
     category: "Purity & Quality",
@@ -21,7 +21,7 @@ const faqData = [
     category: "Vedic Process",
   },
   {
-    question: "Can people with lactose intolerance consume Dairy Cool Ghee?",
+    question: "Can people with lactose intolerance consume Dairy Cool Farm Ghee?",
     answer:
       "Yes! During our overnight curd fermentation and traditional bi-directional churning, all milk solids, lactose, and casein proteins are separated and removed in the buttermilk (Chaas). When the extracted makhan is boiled into ghee, only the pure, easily digestible golden fat remains, making it 100% safe for lactose-sensitive individuals.",
     category: "Health & Nutrition",
@@ -39,7 +39,7 @@ const faqData = [
     category: "Cooking & Uses",
   },
   {
-    question: "Is Dairy Cool Ghee tested in certified laboratories?",
+    question: "Is Dairy Cool Farm Ghee tested in certified laboratories?",
     answer:
       "Yes! Every batch produced at our Jansiwana village farm undergoes rigorous 5-step quality testing, including NABL lab certification for zero adulteration, zero palm oil, zero animal fat, and exact RM (Reichert-Meissl) value verification to ensure 100% purity before it is sealed in glass jars.",
     category: "Purity & Quality",

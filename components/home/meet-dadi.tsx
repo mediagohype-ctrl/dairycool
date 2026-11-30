@@ -59,7 +59,7 @@ export default function MeetDadi() {
 
             <div className="space-y-4 text-[#5A4F43] text-sm md:text-base leading-relaxed">
               <p>
-                DAIRY COOL Ghee ki shuruaat hoti hai Kamlesh Gurjari (Dadi) ke paramparik Bilona process se. Unka maanna hai ki ghee sirf ek khaadya padarth nahi, balki sehat aur sanskaron ka prateek hai, isi liye har batch pyaar, dhairya aur parampara ke saath tayar kiya jaata hai.
+                DAIRY COOL FARM Ghee ki shuruaat hoti hai Kamlesh Gurjari (Dadi) ke paramparik Bilona process se. Unka maanna hai ki ghee sirf ek khaadya padarth nahi, balki sehat aur sanskaron ka prateek hai, isi liye har batch pyaar, dhairya aur parampara ke saath tayar kiya jaata hai.
               </p>
               <p>
                 Hum aaj bhi bilona vidhi se, bina milawat, dheere-dheere pakaya hua ghee banate hain — bilkul waise hi jaise ghar ke liye banaya jaata hai. Farq sirf itna hai ki aaj yeh ghee zyada logon ke ghar tak pahunch raha hai.

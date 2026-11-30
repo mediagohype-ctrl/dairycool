@@ -67,7 +67,7 @@ export default function PrivacyPolicyPage() {
                 <span>Information We Collect &amp; How We Use It</span>
               </h2>
               <p>
-                When you place an order for Bilona Ghee on Dairy Cool or communicate with our support desk via WhatsApp, we collect only the necessary information required to fulfill and deliver your package safely to your doorstep.
+                When you place an order for Bilona Ghee on Dairy Cool Farm or communicate with our support desk via WhatsApp, we collect only the necessary information required to fulfill and deliver your package safely to your doorstep.
               </p>
             </div>
 

@@ -24,7 +24,7 @@ export default function TermsPage() {
             </span>
             <h1 className="text-4xl md:text-5xl font-serif font-black text-slate-900">Terms of Service</h1>
             <p className="text-slate-600 max-w-xl mx-auto text-base">
-              By accessing our website or placing an order with Dairy Cool, you agree to the following transparent terms and artisanal standards.
+              By accessing our website or placing an order with Dairy Cool Farm, you agree to the following transparent terms and artisanal standards.
             </p>
           </div>
 
@@ -36,7 +36,7 @@ export default function TermsPage() {
                 <span>1. Artisanal Nature of Products</span>
               </h2>
               <p>
-                Dairy Cool Bilona Ghee is handcrafted in small batches at our ancestral farm in Village Jansiwana using traditional clay pots and wooden churners (Bilona). Due to natural variations in cattle diet across seasons (green monsoon fodder versus dry winter grass) and natural temperature shifts, slight variations in color (golden yellow hues), aroma intensity, and granular texture (Danedar crystals) are completely normal and represent authentic, non-standardized farm purity.
+                Dairy Cool Farm Bilona Ghee is handcrafted in small batches at our ancestral farm in Village Jansiwana using traditional clay pots and wooden churners (Bilona). Due to natural variations in cattle diet across seasons (green monsoon fodder versus dry winter grass) and natural temperature shifts, slight variations in color (golden yellow hues), aroma intensity, and granular texture (Danedar crystals) are completely normal and represent authentic, non-standardized farm purity.
               </p>
             </div>
 
@@ -56,7 +56,7 @@ export default function TermsPage() {
                 <span>3. Intellectual Property Rights</span>
               </h2>
               <p>
-                All content on this website—including brand logos, product photographs, videos of Dadi Kamlesh, textual descriptions of the Bilona process, and graphics—are the exclusive intellectual property of Dairy Cool Farms. Any unauthorized copying, commercial reproduction, or misrepresentation of our farm content is strictly prohibited under Indian copyright laws.
+                All content on this website—including brand logos, product photographs, videos of Dadi Kamlesh, textual descriptions of the Bilona process, and graphics—are the exclusive intellectual property of Dairy Cool Farm. Any unauthorized copying, commercial reproduction, or misrepresentation of our farm content is strictly prohibited under Indian copyright laws.
               </p>
             </div>
 
@@ -74,13 +74,13 @@ export default function TermsPage() {
                 5. Governing Law &amp; Jurisdiction
               </h2>
               <p>
-                These Terms of Service and any purchase transactions with Dairy Cool shall be governed by and construed in accordance with the laws of India. Any disputes arising out of website usage or product purchases shall be subject to the exclusive jurisdiction of the competent courts in Gautam Buddha Nagar (Greater Noida), Uttar Pradesh.
+                These Terms of Service and any purchase transactions with Dairy Cool Farm shall be governed by and construed in accordance with the laws of India. Any disputes arising out of website usage or product purchases shall be subject to the exclusive jurisdiction of the competent courts in Gautam Buddha Nagar (Greater Noida), Uttar Pradesh.
               </p>
             </div>
 
             <div className="pt-6 border-t border-slate-100 flex items-center justify-between text-xs text-slate-400">
               <span>Last Updated: July 2026</span>
-              <span>Dairy Cool Ancestral Farms, Village Jansiwana, UP</span>
+              <span>Dairy Cool Farm, Village Jansiwana, UP</span>
             </div>
 
           </div>

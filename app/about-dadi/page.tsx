@@ -123,7 +123,7 @@ export default function AboutDadiPage() {
         <div className="absolute inset-0 w-full h-full z-0 overflow-hidden bg-[#18130F]">
           <Image
             src="/images/Dairy Cool banner 2.png"
-            alt="Dairy Cool Authentic Bilona Ghee"
+            alt="Dairy Cool Farm Authentic Bilona Ghee"
             fill
             sizes="100vw"
             priority
@@ -190,7 +190,7 @@ export default function AboutDadiPage() {
         <div className="space-y-6">
           <div className="space-y-2">
             <span className="font-cursive text-2xl text-[#0078BE] font-bold flex items-center gap-1">
-              The Dairy Cool Story <span className="text-sm">♡</span>
+              The Dairy Cool Farm Story <span className="text-sm">♡</span>
             </span>
             <h2 className="text-3xl sm:text-4xl md:text-5xl font-serif font-black leading-tight text-slate-900">
               Namaste, Main Kamlesh Gurjari (Dadi) hoon, <br />
@@ -247,7 +247,7 @@ export default function AboutDadiPage() {
             <div className="relative w-full overflow-hidden bg-slate-900">
               <Image
                 src="/images/Dairy Cool banner v.png"
-                alt="Dairy Cool Authentic Bilona Ghee"
+                alt="Dairy Cool Farm Authentic Bilona Ghee"
                 width={1920}
                 height={600}
                 sizes="100vw"
@@ -266,7 +266,7 @@ export default function AboutDadiPage() {
             <span className="font-cursive text-2xl text-[#0078BE] font-bold block">How We Make It</span>
             <h2 className="text-3xl sm:text-4xl font-serif font-black text-slate-900">The Four Pillars of Purity</h2>
             <p className="text-slate-500 mt-3 max-w-xl mx-auto text-sm leading-relaxed">
-              Every step of our process is deliberate and non-negotiable. This is what makes Dairy Cool ghee different from everything else in the market.
+              Every step of our process is deliberate and non-negotiable. This is what makes Dairy Cool Farm ghee different from everything else in the market.
             </p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">

@@ -324,7 +324,7 @@ function TrackOrderContent() {
                       Have questions about your delivery? Contact our farm team:
                     </span>
                     <a
-                      href={`https://wa.me/919716003060?text=Hi%20DairyCool%2C%20I%20am%20tracking%20order%20${activeOrder.orderNumber}`}
+                      href={`https://wa.me/919716003060?text=Hi%20Dairy%20Cool%20Farm%2C%20I%20am%20tracking%20order%20${activeOrder.orderNumber}`}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="bg-[#22c55e] hover:bg-[#1eb052] text-white font-bold px-4 py-2 rounded-xl flex items-center gap-1.5 transition"
